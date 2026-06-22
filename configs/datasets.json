@@ -1,0 +1,26 @@
+{
+  "domain": 100000,
+  "seed": 20260521,
+  "out_dir": "data",
+
+  "sizes": [10000, 100000, 1000000, 10000000],
+
+  "distributions": {
+    "uniform":  {},
+    "gaussian": {},
+    "clusters": { "k": 16 },
+    "grid":     {},
+    "skewed":   { "power": 3 },
+    "streaks":  { "k": 6, "per_size": { "10000": { "k": 15 }, "100000": { "k": 40 }, "1000000": { "k": 80 }, "10000000": { "k": 160 } } },
+    "walk":     {},
+    "spiral":   { "turns": 3 }
+  },
+
+  "queries": {
+    "out_dir": "queries",
+    "counts": [100, 10000, 100000],
+    "placements": ["random", "sequential"],
+    "radius": [0.01, 0.1],
+    "shapes": { "circle": 0, "triangle": 3, "square": 4, "pentagon": 5, "hexagon": 6 }
+  }
+}
